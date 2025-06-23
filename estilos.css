@@ -1,0 +1,59 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #d4bea0;
+    color: #fff;
+    font-family: 'Roboto', sans-serif;
+}
+
+.contenedor {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 0;
+}
+
+.titulo {
+    font-size: 24px;
+    padding: 20px 0;
+}
+
+.producto {
+    background-color: #9fced4;
+    border-radius: 10px;
+    font-weight: bold;
+    padding: 10px;
+    position: relative;
+    overflow: hidden;
+    background-size: contain;
+    background-repeat: no-repeat;
+    flex: 1 1 250px; 
+}
+
+.producto .textos {
+    height: 100%;
+}
+
+.producto img {
+    max-width: 150px;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-right: 20px;
+}
+
+.contenedor-tenis {
+    Height: 100%;
+
+    /* Flexbox para alinear los productos
+    display: flex;
+    gap: 25px;*/
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
